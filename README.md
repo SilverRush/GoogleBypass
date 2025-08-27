@@ -1,0 +1,2 @@
+# GoogleBypass
+https://google.com
